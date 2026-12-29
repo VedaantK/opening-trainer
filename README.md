@@ -4,6 +4,15 @@
 
 **Learn chess openings by playing them.** **[Try it live →](https://opening-trainer-u1ow.onrender.com)**
 
+## In plain English
+
+- **What it is:** a website that teaches you chess openings, the first several moves of a game.
+- **Why it matters:** most people learn openings by memorizing lists of moves, then forget them. Playing the moves and reviewing them at the right time helps them stick.
+- **How it works:** you play an opening on the board with arrows to guide you, then again without help. Openings you miss come back sooner, like flashcards.
+- **Result:** a working app with nine sets of openings, plus a tool that names any opening you play and shows what real players do next.
+
+## Why I built it this way
+
 Most opening tools have you memorize lines from a list. This one makes you play them on the board,
 then brings back the lines you get wrong until they stick.
 
